@@ -8,7 +8,7 @@
 
 ## ⛧ [ NULL_STAGE::INIT ]
 
-`RUST` ⇢ `BACKEND` ⇢ `SYSTEMS` ⇢ `CRYPTO`
+`WEB` ⇢ `SYSTEMS` ⇢ `EXPLOITATION` ⇢ `AD` ⇢ `REDTEAM` ⇢ `OFFSEC`
 
 ```
 [ STATUS ]
