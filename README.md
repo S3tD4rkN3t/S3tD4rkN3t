@@ -13,7 +13,7 @@
 ```
 [ STATUS ]
 progress      : ███▒▒▒▒▒▒ ??%
-consistency   : 6h/day
+consistency   : h/day
 ```
 
 ---
